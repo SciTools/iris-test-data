@@ -54,6 +54,7 @@ jobs:
       - name: create environment
         uses: mamba-org/setup-micromamba@f457c30a868e4760d3a6fcea5f25dc655b8edf39
         with:
+          environment-name: release-env
           create-args: iris-grib
       - name: generate index
         working-directory: indexing
